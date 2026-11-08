@@ -7,15 +7,29 @@ Current features:
  - Control player camera distance
 
 ### 💾 Download binary releases
-https://github.com/V10git/HoNOpenACD/releases
+* For **Classic HoN** download `HoNOpenACD`
+* For **Reborn HoN** download `HoNOpenACD-reborn`\
+🇷🇺
+* Для **Классического HoN** качайте `HoNOpenACD`
+* Для **Reborn HoN** качайте `HoNOpenACD-reborn`
+
+**https://github.com/V10git/HoNOpenACD/releases**
 
 Closed source, full featured version **HoN ACD** can be downloaded from official page https://v10.name/acd/
 
 ### 🚀 Usage
 * **Extract** `HoNOpenACD.exe` to folder in your computer
-* **Start the game** and wait until you reach the main lobby or the game logic loads.
+* **Start the game** and wait until you reach the main lobby or the game logic loads
 * **Run** `HoNOpenACD.exe`
-* **Configure settings (Optional)**: After the first launch, a `config.json` file will automatically be created in the same folder. You can edit this file to change the maximum camera distance (e.g., `"MaxCameraDistance": 4500`).
+* **Configure settings (Optional)**: After the first launch, a `config.json` file will automatically be created in the same folder. You can edit this file to change the maximum camera distance (e.g., `"MaxCameraDistance": 4500`)\
+
+### 🇷🇺🚀 Использование
+
+* **Распакуйте** `HoNOpenACD.exe` в папку на компьютере
+* **Запустите игру** и подождите, появления главного меню
+* **Запустите** `HoNOpenACD.exe`
+* **Настройки (необязательно)**: После первого запуска будет автоматически создан файл `config.json` в том же каталоге. Вы можете изменить этот файл для изменения максимальной дистанции камеры (например, `"MaxCameraDistance": 4500")
+
 
 ### 💡 Build for legacy HoN
 `git clone https://github.com/V10git/HoNOpenACD.git`  
