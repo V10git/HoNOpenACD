@@ -3,7 +3,7 @@
 internal static class Consts
 {
 #if BUILD_REBORN
-    internal const string PROCESS_NAME = "juvio";
+    internal const string PROCESS_NAME = "heroesofnewerth";
 #else
     internal const string PROCESS_NAME = "hon";
 #endif
