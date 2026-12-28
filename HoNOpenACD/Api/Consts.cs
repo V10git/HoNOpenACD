@@ -40,7 +40,11 @@ internal static class Consts
     {
         internal static class CPlayer
         {
+#if BUILD_REBORN
+            internal const ushort fRenderCameraDistance = 0x150; // CPlayer::m_fRenderCameraDistance offset
+#else
             internal const ushort fRenderCameraDistance = 0x118; // CPlayer::m_fRenderCameraDistance offset
+#endif
         }
     }
 }
